@@ -1,0 +1,12 @@
+react is made in 2013 by meta(facebook) - Joden walkae
+
+Library- give the particular feature to a website
+ex: GSAP, Lenis, ReactJs
+
+FrameWork- all things in one form(inbuilt)
+ex: NextJS, Angualar, Remix
+
+Real DOM and Virtual DOM(it is by react)-through which the whole site will not loaded only the necessary part will load or back to work 
+where as for real DOM the whole webpage were load after we can change the certain code
+
+Bunder we use - Vite
